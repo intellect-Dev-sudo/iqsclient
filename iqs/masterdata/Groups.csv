@@ -1,0 +1,487 @@
+GrType,GrCode,GrName
+P,NFTY, Nifty 50
+P,P0009,NIfty 500
+P,P0027,Nifty 100
+P,NFTYJR,Nifty Next 50
+P,P0007,Bank Nifty
+P,P0022,Nifty MidCap 100 Free
+P,P0038,Nifty MidCap 50
+P,P0039,Nifty Realty
+P,P0036,Nifty Infra
+P,P0002,Nifty IT
+P,P0029,NIfty Energy
+P,P0004,Nifty FMCG
+P,P0006,Nifty MNC
+P,P0030,Nifty Pharma
+P,P0037,Nifty PSE
+P,P0003,Nifty PSU Bank
+P,P0028,Nifty Service
+P,P0049,Nifty Auto
+P,P0050,Nifty Metal
+P,P0051,Nifty Media
+P,P0052,Nifty Divopp
+P,P0053,Nifty 200
+P,P0054,Nifty Smallcap 100 Free
+P,P0055,Nifty Commodities
+P,P0056,NiftyConsu
+P,P0057,Nifty  Financial Services
+P,P0062,CPSE Index
+P,P0063,Nifty 50 value 20
+P,P0064,Nifty Growth Sectors 15
+P,P0065,Nifty LOW VOLATILITY
+P,P0066,Nifty ALPHA 50
+P,P0067,Nifty BETA
+P,P0068,NIFTY 100 EQUAL WEIGHT
+P,P0074,NIFTY DIVIDEND
+P,P0075,NIFTY MID LIQ15
+P,P0076,NIFTY PVT BANK
+P,P0078,NISML50
+P,p0079,NISML250
+P,p0080,NIMS400
+P,p0081,NIFTY100EQ
+P,p0082,NIFTY100LO
+P,P0083,NIFTYCONSR
+P,P0084,NIFTYHEALTH
+P,P0085,NIFTYOILGAS
+P,P0086,NIFTYLARGEMID250
+P,P0087,NIFTYMICRO250
+P,P0088,NIFTY500MU502525
+P,P0089,NIFTY100QU
+P,P0090,NIFTY200MO
+P,P0092,NIFTYFINSR25 50
+P,P0094,NIFTYMIDSE
+P,P0095,NIFTYDigital
+P,P0096,NIMID150
+P,P0097,NIFTY SME
+P,P0098,Nifty Total Market
+P,P0099,Nifty M 150 M50
+P,P0100,Nifty M 150 Q
+P,P0101,Nifty 200 Alpha30 
+P,P0102,Nifty 200 Quality30
+P,P0103,NIDEFENCE
+P,P0104,Nifty India Tourism
+P,P0105,Nifty Capital Market
+P,P0106,Nifty Mobility
+P,P0108,Nifty Sml250 Q50
+P,P0109,Nifty Top 15 EW
+P,P0110,Nifty100 Alpha 30
+P,P0112,Nifty200 Value 30
+P,P0113,Nifty500 EW
+P,P0114,Nifty Multi MQ 50
+P,P0115,Nifty500 Value 50
+P,P0116,Nifty Top 20 EW
+P,P0117,Nifty CoreHousing
+P,P0118,Nifty FinSerExBnk
+P,P0119,Nifty Housing
+P,P0120,Nifty IPO
+P,P0121,Nifty MS Fin Serv
+P,P0123,Nifty MS IT Telcm
+P,P0124,Nifty NonCyc Cons
+P,P0125,Nifty Rural
+P,P0129,Nifty500 LMS Eql
+P,P0131,Nifty500 Qlty50
+P,P0132,Nifty500 LowVol50
+P,P0133,Nifty500 MQVLv50
+Q,SENSEX, Bse Sensex
+Q,BSE100,Bse 100
+Q,BSE200,Bse 200
+Q,BSE500,Bse 500
+Q,BSEIT,Bse IT
+Q,BSFMCG,Bse FMCG
+Q,BSCAPG,Bse Capital Goods
+Q,BSCONS,Bse ConsDura
+Q,BSHEAL,Bse Healthcare
+Q,BSPSU,Bse PSU
+Q,BSTECK,Bse Teck
+Q,P0008,Bse Banks
+Q,P0010,Bse Auto
+Q,P0011,Bse Metal
+Q,P0012,Bse Oil/Gas
+Q,P0013,Bse Midcap
+Q,P0016,Bse SmallCap
+Q,P0033,Bse Realty
+Q,P0034,Bse Power
+Q,P0035,Bse IPO
+Q,P0037,Bse SmeIPO
+Q,P0039,BSE CPSE
+Q,P0040,BSE Energy
+Q,P0041,BSE Finance
+Q,P0042,BSE Utility
+Q,P0043,BSE Industrial
+Q,P0045,BSE 1000 Index
+J,I0456,Mining & Minerals Bse
+I,I0345,Mining & Minerals Nse
+J,I0002,Finance Investment Bse
+I,I0153,Finance Investment Nse
+J,I0022,IT - Software Bse
+I,I0171,IT - Software Nse
+J,I0082,Diversified Bse
+I,I0139,Diversified Nse
+J,I0075,Film Prod & Entertainment Bse
+J,I0045,Cement & Constr Materials Bse
+J,I0076,Engineering Construction Bse
+I,I0146,Engineering Construction Nse
+J,I0431,Trading Bse
+J,I0405,Plastic Products Bse
+J,I0428,Textile - Manmade  Fibres Bse
+J,I0077,Finance NBFC Bse
+J,I0009,Engineering Bse
+J,I0429,Textile - Spinning Bse
+J,I0003,Castings / Forgings Bse
+J,I0403,Pharmaceuticals & Drugs Bse
+I,I0303,Pharmaceuticals & Drugs Nse
+J,I0087,Chemicals Bse
+I,I0127,Chemicals Nse
+J,I0426,Textile Bse
+J,I0430,Textile - Weaving Bse
+J,I0063,Finance Stock Broking Bse
+J,I0081,Oil Exploration Bse
+J,I0011,Electric Equipment Bse
+I,I0141,Electric Equipment Nse
+J,I0056,Bearings Bse
+J,I0033,Metal - Non Ferrous Bse
+J,I0028,Logistics Bse
+J,I0020,IT - Hardware Bse
+J,I0417,Ship Building Bse
+I,I0125,Cement & Constr Materials Nse
+J,I0433,Travel Services Bse
+J,I0071,Engineering Ind. Equip Bse
+I,I0147,Engineering Ind. Equip Nse
+I,I0331,Trading Nse
+J,I0406,Port Bse
+I,I0306,Port Nse
+J,I0408,Power Gen./Distribution Bse
+I,I0308,Power Gen./Distribution Nse
+J,I0424,Telecom - Equipment Bse
+J,I0016,Consumer Food Bse
+I,I0134,Consumer Food Nse
+J,I0420,Steel & Iron Products Bse
+J,I0012,Dyes & Pigments Bse
+J,I0415,Retailing Bse
+I,I0315,Retailing Nse
+I,I0155,Finance Stock Broking Nse
+J,I0067,Forgings Bse
+J,I0092,Amusement Parks Bse
+J,I0010,Electrodes & Weld Equip Bse
+J,I0037,Household & Personal Prod Bse
+J,I0034,Hospital & Healthcare Srvc Bse
+J,I0416,Rubber Products Bse
+J,I0432,Trans Towers/Equipments Bse
+J,I0030,Medical Equip/Supplies Bse
+J,I0035,Hotel Resort & Restaurants Bse
+I,I0163,Hotel Resort & Restaurants Nse
+J,I0041,Agriculture Bse
+J,I0015,Miscellaneous Bse
+I,I0177,Logistics Nse
+J,I0085,Construction Real Estate Bse
+J,I0042,Paper & Paper Products Bse
+I,I0150,Fertilizers Nse
+I,I0133,Construction Real Estate Nse
+J,I0401,Pesticides & Agrochemicals Bse
+J,I0031,Packaging Bse
+J,I0007,Finance Housing Bse
+J,I0060,Cable Bse
+I,I0121,Cable Nse
+I,I0140,Dyes & Pigments Nse
+J,I0068,Paints Bse
+I,I0202,Paints Nse
+J,I0008,Electronic Components Bse
+J,I0017,Industrial Gases & Fuels Bse
+J,I0418,Shipping Bse
+J,I0025,Laminates / Decoratives Bse
+I,I0124,Castings / Forgings Nse
+J,I0032,Metal - Ferrous Bse
+J,I0054,Banks Public Bse
+J,I0057,BPO / ITeS Bse
+J,I0423,Tea / Coffee Bse
+I,I0144,Engineering Nse
+J,I0419,Solvent Extraction Bse
+J,I0055,Batteries Bse
+I,I0165,Household & Personal Prod Nse
+I,I0329,Textile - Spinning Nse
+I,I0305,Plastic Products Nse
+J,I0446,Auto Ancilliaries Bse
+J,I0079,Diamond & Jewelry Bse
+J,I0409,Printing & Publishing Bse
+I,I0309,Printing & Publishing Nse
+J,I0411,Railways Wagons Bse
+I,I0320,Steel & Iron Products Nse
+I,I0162,Hospital & Healthcare Srvc Nse
+J,I0436,Tyres Bse
+I,I0336,Tyres Nse
+J,I0427,Textile - Machinery Bse
+J,I0439,IT - Educational Institutions 
+I,I0339,IT - Educational Institutions 
+J,Bse Gr,Wood & Wood Products Bse
+I,Nse Gr,Wood & Wood Products Nse
+J,I0091,Aluminium &  Products Bse
+J,I0074,Fertilizers Bse
+I,I0154,Finance NBFC Nse
+J,I0062,Ceramic/Mrbl/Grnit/Sanit Bse
+I,I0126,Ceramic/Mrbl/Grnit/Sanit Nse
+I,I0183,Miscellaneous Nse
+I,I0326,Textile Nse
+J,I0070,Glass Bse
+I,I0161,Glass Nse
+J,I0421,Steel/Sponge Iron/Pig Iron Bse
+J,I0051,Automobiles Truck/LCV Bse
+I,I0111,Automobiles Truck/LCV Nse
+J,I0065,Floriculture Bse
+J,I0402,Petrochemicals Bse
+J,I0039,Breweries & Distilleries Bse
+J,I0414,Refractories Bse
+I,I0301,Pesticides & Agrochemicals Nse
+I,I0324,Telecom - Equipment Nse
+J,I0047,Automobiles 2 & 3 Wheeler Bse
+I,I0105,Automobiles 2 & 3 Wheeler Nse
+I,I0346,Auto Ancilliaries Nse
+J,I0040,Banks Private Bse
+I,I0112,Banks Private Nse
+I,I0151,Film Prod & Entertainment Nse
+J,I0090,Cons.Dura Dom Appliances Bse
+I,I0130,Cons.Dura Dom Appliances Nse
+J,I0422,Sugar Bse
+I,I0322,Sugar Nse
+J,I0073,Ferro & Silica Manganese Bse
+I,I0203,Paper & Paper Products Nse
+I,I0114,Banks Public Nse
+I,I0328,Textile - Manmade  Fibres Nse
+J,I0410,Printing & Stationery Bse
+I,I0159,Forgings Nse
+J,I0413,Refineries Bse
+I,I0313,Refineries Nse
+I,I0182,Metal - Non Ferrous Nse
+J,I0425,Telecom - Service  Provider Bs
+I,I0325,Telecom - Service  Provider Ns
+J,I0024,Leather Bse
+I,I0174,Leather Nse
+J,I0014,Courier  Services Bse
+I,I0135,Courier  Services Nse
+J,I0043,Air Conditioners Bse
+I,I0099,Air Conditioners Nse
+I,I0098,Agriculture Nse
+J,I0438,IT - Education Bse
+I,I0143,Electronic Components Nse
+J,I0435,TV BCast & SW Prod Bse
+I,I0330,Textile - Weaving Nse
+I,I0152,Finance Housing Nse
+J,I0001,Abrasives Bse
+I,I0097,Abrasives Nse
+J,I0018,Educational Institutions Bse
+J,I0029,Lubricants Bse
+I,I0179,Lubricants Nse
+J,I0083,Cons.Dura Electronics Bse
+I,I0323,Tea / Coffee Nse
+I,I0101,Aluminium &  Products Nse
+J,I0404,Photographic Products Bse
+I,I0168,Educational Institutions Nse
+I,I0338,IT - Education Nse
+I,I0169,IT - Hardware Nse
+I,I0335,TV BCast & SW Prod Nse
+J,I0412,Ratings Bse
+I,I0312,Ratings Nse
+J,I0187,Animation Bse
+J,I0080,Diesel Engines Bse
+I,I0138,Diesel Engines Nse
+I,I0316,Rubber Products Nse
+J,I0049, Automobiles - Passanger Cars 
+J,I0072,Fasteners Bse
+J,I0021,IT - Networking Bse
+I,I0170,IT - Networking Nse
+I,I0318,Shipping Nse
+J,I0089,Compressors / Pumps Bse
+I,I0129,Compressors / Pumps Nse
+I,I0117,BPO / ITeS Nse
+I,I0142,Electrodes & Weld Equip Nse
+J,I0005,Automobiles Tractor Bse
+I,I0108,Automobiles Tractor Nse
+I,I0115,Batteries Nse
+J,I0013,Detergents & Soaps Bse
+J,I0046,Aquaculture Bse
+I,I0167,Industrial Gases & Fuels Nse
+J,I0044,Airlines Bse
+I,I0100,Airlines Nse
+I,I0120,Breweries & Distilleries Nse
+J,I0004,Carbon Black Bse
+I,I0123,Carbon Black Nse
+J,I0088,Cigarettes / Tobacco Bse
+I,I0128,Cigarettes / Tobacco Nse
+I,I0319,Solvent Extraction Nse
+J,I0064,Finance Term Lending Bse
+I,I0137,Diamond & Jewelry Nse
+I,I0173,Laminates / Decoratives Nse
+J,I0069,Gas Transmission/Marketing Bse
+I,I0160,Gas Transmission/Marketing Nse
+I,I0107, Automobiles - Passanger Cars 
+I,I0188,Oil Exploration Nse
+I,I0131,Cons.Dura Electronics Nse
+J,I0442,Insurance Bse
+I,I0342,Insurance Nse
+I,I0156,Finance Term Lending Nse
+I,I0327,Textile - Machinery Nse
+I,I0149,Ferro & Silica Manganese Nse
+I,I0321,Steel/Sponge Iron/Pig Iron Nse
+I,I0304,Photographic Products Nse
+I,I0332,Trans Towers/Equipments Nse
+J,I0437,Watches & Accessories Bse
+I,I0337,Watches & Accessories Nse
+I,I0310,Printing & Stationery Nse
+I,I0302,Petrochemicals Nse
+J,I0443,Finance - Others Bse
+I,I0343,Finance - Others Nse
+I,I0116,Bearings Nse
+I,I0148,Fasteners Nse
+I,I0311,Railways Wagons Nse
+I,I0333,Travel Services Nse
+J,I0441,Automobiles - Dealers & Distri
+I,I0314,Refractories Nse
+I,I0102,Amusement Parks Nse
+J,I50002,Aerospace & Defense Bse
+I,I50001,Aerospace & Defense Nse
+C,B1058,Surana Udyog Bse
+C,B1073,MNC Bse
+B,B0073,MNC Nse
+C,B1021,Gulabchand Doshi Bse
+C,B1074,Adani Group Bse
+B,B0074,Adani Group Nse
+C,B1006,Birla Aditya Bse
+B,B0006,Birla Aditya Nse
+C,B1020,Goenka GP Bse
+C,B1045,PSU Bse
+C,B1036,Lalbhai Bse
+B,B0020,Goenka GP Nse
+C,B1051,Ruchi Bse
+B,B0051,Ruchi Nse
+C,B1048,Raunaq Singh Bse
+B,B0048,Raunaq Singh Nse
+B,B0036,Lalbhai Nse
+C,B1061,Tata Bse
+C,B1031,Kalyani Bse
+B,B0031,Kalyani Nse
+B,B0061,Tata Nse
+C,B1004,Bajaj Bse
+B,B0004,Bajaj Nse
+C,B1049,Remi Bse
+C,B1027,Ispat Bse
+B,B0045,PSU Nse
+C,B1053,Sakthi Bse
+B,B0053,Sakthi Nse
+C,B1029,Jatia Bse
+C,B1005,Bhilwara Bse
+C,B1062,TCI Bhoruka Bse
+C,B1010,Birla MP Bse
+B,B0010,Birla MP Nse
+C,B1003,Arya Bse
+C,B1071,Wadia Bse
+B,B0071,Wadia Nse
+C,B1070,Vinod Doshi Bse
+C,B1014,Dhanuka SL Bse
+C,B1050,RPG Enterprises Bse
+B,B0005,Bhilwara Nse
+C,B1039,Murugappa Chettiar Bse
+B,B0039,Murugappa Chettiar Nse
+B,B0050,RPG Enterprises Nse
+C,B1007,Birla BK Bse
+B,B0007,Birla BK Nse
+C,B1009,Birla KK Bse
+B,B0009,Birla KK Nse
+C,B1011,Birla SK Bse
+C,B1030,Jindal BC Bse
+B,B0030,Jindal BC Nse
+C,B1013,DCM Bse
+B,B0013,DCM Nse
+C,B1043,Piramal Ajay Bse
+B,B0043,Piramal Ajay Nse
+C,B1038,Ambani Mukesh Bse
+B,B0038,Ambani Mukesh Nse
+C,B1069,Videocon Bse
+C,B1064,Thapar Bse
+C,B1015,Elgi Bse
+B,B0015,Elgi Nse
+C,B1052,S Kumars Bse
+C,B1033,Kirloskar Bse
+C,B1034,Krishna Bse
+C,B1017,Excel Bse
+C,B1041,Parijat Bse
+B,B0017,Excel Nse
+C,B1046,Raheja Rajan Bse
+B,B0046,Raheja Rajan Nse
+C,B1012,Chidambaram MA Bse
+C,B1022,Hari Shankar Singhania Bse
+C,B1018,Garware Bse
+C,B1019,Godrej Bse
+C,B1024,Hinduja Bse
+B,B0024,Hinduja Nse
+B,B0019,Godrej Nse
+B,B0064,Thapar Nse
+C,B1065,Torrent Bse
+C,B1054,Shiv Nadar Bse
+B,B0054,Shiv Nadar Nse
+C,B1075,HDFC Group Bse
+B,B0075,HDFC Group Nse
+C,B1023,Hero Bse
+B,B0023,Hero Nse
+C,B1008,Birla CK Bse
+B,B0021,Gulabchand Doshi Nse
+C,B1057,Somany Bse
+C,B1002,Arvind Mafatlal Bse
+C,B1076,ICICI Group Bse
+B,B0076,ICICI Group Nse
+C,B1025,Indiabulls Bse
+C,B1028,Jain Shudh Bse
+C,B1026,Indo Rama Bse
+B,B0026,Indo Rama Nse
+C,B1040,Jindal OP Bse
+B,B0040,Jindal OP Nse
+B,B0022,Hari Shankar Singhania Nse
+C,B1032,Khatau Bse
+B,B0033,Kirloskar Nse
+B,B0041,Parijat Nse
+C,B1077,L&T Group Bse
+B,B0077,L&T Group Nse
+C,B1035,Lakshmi Bse
+C,B1037,Mahindra & Mahindra Bse
+B,B0037,Mahindra & Mahindra Nse
+B,B0012,Chidambaram MA Nse
+C,B1067,UB Bse
+B,B0067,UB Nse
+C,B1055,Shriram Industrial Enterprises
+B,B0055,Shriram Industrial Enterprises
+B,B0002,Arvind Mafatlal Nse
+B,B0057,Somany Nse
+B,B0008,Birla CK Nse
+B,B0070,Vinod Doshi Nse
+C,B1042,Pennar Bse
+B,B0042,Pennar Nse
+C,B1060,Taparia Bse
+C,B1047,Rane Bse
+B,B0047,Rane Nse
+B,B0025,Indiabulls Nse
+C,B1001,Ambani Anil Bse
+B,B0001,Ambani Anil Nse
+C,B1063,TG Venkatesh Bse
+C,B1056,Shriram Group Bse
+B,B0056,Shriram Group Nse
+B,B0063,TG Venkatesh Nse
+C,B1066,TVS Iyengar Bse
+B,B0066,TVS Iyengar Nse
+B,B0060,Taparia Nse
+B,B0058,Surana Udyog Nse
+C,B1059,Suryalakshmi Bse
+B,B0059,Suryalakshmi Nse
+B,B0062,TCI Bhoruka Nse
+B,B0065,Torrent Nse
+B,B0078,Vardhman Nse
+C,B1078,Vardhman Bse
+C,B1044,Piramal Dilip Bse
+B,B0044,Piramal Dilip Nse
+Q,BSEAGR,Bse A Group
+Q,P0014,Bse B Group
+P,P0001,Nse F&O Scrips
+Q,P0017,Bse F&O Scrips
+M,M0001,MCX Underlying Near Expiry
+M,M0002,MCX Underlying Next Expiry
+Y,Y0001,NSE Curr FUT Near Expiry
+Y,Y0002,NSE Curr FUT Next Expiry
+D,D0001,NSE FUT Near Expiry
+D,D0002,NSE FUT Next Expiry
